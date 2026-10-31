@@ -1,0 +1,14 @@
+{
+  "scope": "bounded 12-record original-L5 canary, not corpus run",
+  "model": "qwen3.5-122b-a10b-fp8",
+  "chunk_size": 1024,
+  "temperature": 0.3,
+  "top_p": 0.9,
+  "max_tokens": 8192,
+  "thinking": false,
+  "id_field": "rewrite_id",
+  "id_suffix": "_qwen122b",
+  "reference_cleaner": "canonical default unchanged",
+  "runner_sha256": "be42fc5c43fe4908c99d1df16e96ea5e40cc6f014b5aab14ce79731b3794897f",
+  "prompt_sha256": "48a8bfb6b972d72478af7ce817c97208f14e775ab57e415ebb4298a6394c6012"
+}

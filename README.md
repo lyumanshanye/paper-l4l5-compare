@@ -21,3 +21,10 @@ network; it renders entirely on `github.com` without JavaScript.
 - `review.md` and `reviews/`: GitHub-native comparison pages
 - `results/`: inference results, samples, and retrieval manifest
 - `scripts/`: reproducible retrieval, sampling, inference, and page-generation scripts
+
+## CC 原版 L5 小样（2026-10-30）
+
+- [12 条原文与改写对照及验证结果](cc-original-l5-20261030/README.md)
+- [在线左右对照页面](https://lyumanshanye.github.io/paper-l4l5-compare/cc-original-l5-20261030/compare.html)
+
+使用原版论文 L5 prompt 对 CC/技术文本试跑，包含质量抽查问题说明。
